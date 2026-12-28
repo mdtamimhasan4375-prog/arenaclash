@@ -1,0 +1,13 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Player leaderboard — ArenaClash</title><meta name="description" content="Ranked players by ELO with K/D, win rate and tier badges from Bronze to Pro."><link rel="stylesheet" href="style.css"></head>
+<body data-page="players"><main>
+<section><div class="wrap"><div class="eyebrow">Individual rankings</div><h1 style="font-size:clamp(1.9rem,4vw,2.8rem)">Player leaderboard</h1>
+<p class="muted" style="margin:10px 0 20px">ELO, K/D and win rate across every ranked bracket. Tiers run Bronze → Silver → Gold → Platinum → Diamond → Pro.</p>
+<div class="tabs"><button class="chip" data-period="week">This week</button><button class="chip" data-period="month">This month</button><button class="chip on" data-period="all">All time</button></div>
+<div class="filters"><input id="plSearch" placeholder="Search player, name or team…" style="flex:2">
+<select id="plGame"><option value="">All games</option></select></div>
+<div id="plTable"></div>
+<div class="banner" style="margin-top:30px"><img src="images/leaderboard-screen.jpg" alt="Arcade leaderboard screen with high scores">
+<div class="cap"><h2>Your name belongs up there</h2><p style="margin:8px 0 14px">Every verified match moves your ELO. Enter a free bracket this week and start climbing.</p>
+<a class="btn" href="tournaments.html">Find a free tournament</a></div></div>
+</div></section></main><script src="app.js"></script></body></html>

@@ -1,0 +1,14 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tournaments — ArenaClash</title><meta name="description" content="Browse open, live and upcoming esports tournaments across six games with real prize pools."><link rel="stylesheet" href="style.css"></head>
+<body data-page="tournaments"><main>
+<section><div class="wrap"><div class="eyebrow">Compete</div><h1 style="font-size:clamp(1.9rem,4vw,2.8rem)">Tournaments</h1>
+<p class="muted" style="margin:10px 0 22px">Every bracket on the platform — filter by game, format, status or entry fee, then register your squad before slots fill.</p>
+<div class="filters">
+<input id="fSearch" placeholder="Search tournaments or games…" style="flex:2">
+<select id="fGame"><option value="">All games</option></select>
+<select id="fFormat"><option value="">All formats</option><option>Single Elimination</option><option>Double Elimination</option><option>Round Robin</option><option>Swiss</option></select>
+<select id="fStatus"><option value="">All statuses</option><option value="open">Registration open</option><option value="live">Live now</option><option value="soon">Upcoming</option><option value="done">Completed</option></select>
+<select id="fEntry"><option value="">Free & paid</option><option value="free">Free entry</option><option value="paid">Paid entry</option></select>
+<select id="fSort"><option value="prize">Sort: prize pool</option><option value="date">Sort: start date</option><option value="slots">Sort: slots left</option></select>
+</div><p class="muted" id="tCount" style="margin-bottom:14px"></p>
+<div class="grid" id="tGrid"></div></div></section></main><script src="app.js"></script></body></html>

@@ -1,0 +1,19 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Match centre — ArenaClash</title><meta name="description" content="Live scores, upcoming fixtures, results and score reporting with dispute desk."><link rel="stylesheet" href="style.css"></head>
+<body data-page="matches"><main>
+<section><div class="wrap"><div class="eyebrow">Match centre</div><h1 style="font-size:clamp(1.9rem,4vw,2.8rem)">Matches</h1>
+<p class="muted" style="margin:10px 0 26px">Live scores update as maps finish. Set reminders for upcoming fixtures and report your own results below.</p>
+<h2 style="margin-bottom:14px">● Live now</h2><div class="strip" id="liveList"></div>
+<h2 style="margin:34px 0 14px">Upcoming fixtures</h2><div class="strip" id="upList"></div>
+<h2 style="margin:34px 0 14px">Recent results</h2><div class="strip" id="doneList"></div>
+<div class="split" style="margin-top:40px"><div class="panel"><h2>Report a score</h2>
+<p class="muted" style="margin:8px 0">Captains: submit your series score within 15 minutes of the final map. Add a dispute note if anything needs admin review.</p>
+<form id="reportForm"><label>Your registered match</label><select id="repMatch"></select>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:12px"><div><label>Your team score</label><input id="repA" type="number" min="0" placeholder="2"></div>
+<div><label>Opponent score</label><input id="repB" type="number" min="0" placeholder="1"></div></div>
+<label>Dispute note (optional)</label><textarea id="repNote" rows="3" placeholder="e.g. Map 2 disconnect at round 18 — VOD timestamp 41:20"></textarea>
+<p class="err" id="repErr"></p><button class="btn" type="submit">Submit score report</button></form></div>
+<div class="panel"><h3>Your score reports</h3><div id="myReports" style="margin-top:12px"></div>
+<h3 style="margin-top:20px">How verification works</h3>
+<p class="muted" style="margin-top:8px">Both captains report independently. Matching scores verify instantly and advance the bracket; mismatches or dispute notes go to the admin desk, decided within two hours on match days.</p></div>
+</div></div></section></main><script src="app.js"></script></body></html>

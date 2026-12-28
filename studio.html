@@ -1,0 +1,27 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Organiser Studio — ArenaClash</title><meta name="description" content="Create a tournament with format, prize pool, entry fee and slots — published instantly."><link rel="stylesheet" href="style.css"></head>
+<body data-page="studio"><main>
+<section><div class="wrap"><div class="eyebrow">Organiser Studio</div><h1 style="font-size:clamp(1.9rem,4vw,2.8rem)">Run your own bracket</h1>
+<p class="muted" style="margin:10px 0 24px">Campus cup or broadcast league — set the format, prize pool and entry fee, and your event goes live in the public tournament list immediately.</p>
+<div class="kpi-grid" id="stStats"></div>
+<div class="split"><div class="panel"><h2>Create tournament</h2>
+<form id="studioForm">
+<label>Tournament name</label><input id="stName" placeholder="e.g. Narail Neon Strike Showdown">
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:12px"><div><label>Game</label><select id="stGame"></select></div>
+<div><label>Format</label><select id="stFormat"><option>Single Elimination</option><option>Double Elimination</option><option>Round Robin</option><option>Swiss</option></select></div></div>
+<div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px"><div><label>Prize pool (৳)</label><input id="stPrize" type="number" min="0" value="50000"></div>
+<div><label>Entry fee (৳)</label><input id="stEntry" type="number" min="0" value="500"></div>
+<div><label>Team slots</label><input id="stSlots" type="number" min="4" max="256" value="16"></div></div>
+<div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px"><div><label>Start date</label><input id="stStart" type="date"></div>
+<div><label>End date</label><input id="stEnd" type="date"></div>
+<div><label>Region</label><select id="stRegion"><option>Bangladesh</option><option>South Asia</option><option>Asia</option><option>Global Online</option></select></div></div>
+<label>Description</label><textarea id="stDesc" rows="4" placeholder="What makes this event worth entering? Venue, broadcast, seeding, prizes…"></textarea>
+<p class="err" id="stErr"></p><button class="btn" type="submit">Publish tournament</button></form></div>
+<div><div class="banner"><img src="images/command-center.jpg" alt="Organiser command centre with multiple monitors">
+<div class="cap"><h3>The organiser console</h3><p>Check-in windows, score verification, dispute desk and prize ledger — included on every plan.</p></div></div>
+<div class="panel" style="margin-top:18px"><h3>Need more firepower?</h3>
+<p class="muted" style="margin:8px 0 12px">Swiss formats, entry-fee collection and promo codes unlock on the Organiser plan.</p>
+<a class="btn ghost sm" href="pricing.html">Compare plans</a></div></div></div>
+<h2 style="margin:36px 0 16px">Tournaments you created</h2>
+<div class="grid" id="stMine"></div>
+</div></section></main><script src="app.js"></script></body></html>
